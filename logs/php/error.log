@@ -1606,3 +1606,249 @@ Stack trace:
 [12-Aug-2026 18:31:26 UTC] PHP Deprecated:  Using null as an array offset is deprecated, use an empty string instead in phar://C:/Program Files (x86)/Local/resources/extraResources/bin/wp-cli/wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
 [12-Aug-2026 18:31:26 UTC] PHP Deprecated:  Using null as an array offset is deprecated, use an empty string instead in phar://C:/Program Files (x86)/Local/resources/extraResources/bin/wp-cli/wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
 [12-Aug-2026 18:31:26 UTC] PHP Deprecated:  Using null as an array offset is deprecated, use an empty string instead in phar://C:/Program Files (x86)/Local/resources/extraResources/bin/wp-cli/wp-cli.phar/vendor/wp-cli/php-cli-tools/lib/cli/Colors.php on line 95
+[12-Aug-2026 18:46:47 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 18:46:47 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 18:46:47 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "u_enqueue" not found or invalid function name in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-canvas.php(17): wp_head()
+#8 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\TABORD...')
+#9 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(19): require_once('C:\\Users\\TABORD...')
+#10 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#11 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Aug-2026 18:46:47 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 18:46:47 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 18:47:46 UTC] PHP Warning:  require_once(C:\Users\TABORDA\Local Sites\udemy\app\public\wp-admin\includes\plugin.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\Users\TABORDA\Local Sites\udemy\app\public\wp-admin\includes\plugin.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php:542
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-config.php(104): require_once()
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-load.php(50): require_once('C:\\Users\\TABORD...')
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(13): require_once('C:\\Users\\TABORD...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#4 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:46 UTC] PHP Warning:  require_once(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-admin/includes/plugin.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-admin/includes/plugin.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php:542
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-config.php(104): require_once()
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-load.php(50): require_once('C:\\Users\\TABORD...')
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(13): require_once('C:\\Users\\TABORD...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#4 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:46 UTC] PHP Warning:  require_once(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-admin/includes/plugin.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-admin/includes/plugin.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php:542
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-config.php(104): require_once()
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-load.php(50): require_once('C:\\Users\\TABORD...')
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(13): require_once('C:\\Users\\TABORD...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#4 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:46 UTC] PHP Warning:  require_once(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-admin/includes/plugin.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-admin/includes/plugin.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php:542
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-config.php(104): require_once()
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-load.php(50): require_once('C:\\Users\\TABORD...')
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(13): require_once('C:\\Users\\TABORD...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#4 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:47 UTC] PHP Warning:  require_once(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-admin/includes/plugin.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-admin/includes/plugin.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php:542
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-config.php(104): require_once()
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-load.php(50): require_once('C:\\Users\\TABORD...')
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(13): require_once('C:\\Users\\TABORD...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#4 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:47 UTC] PHP Warning:  require_once(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-admin/includes/plugin.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 18:47:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-admin/includes/plugin.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php:542
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-config.php(104): require_once()
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-load.php(50): require_once('C:\\Users\\TABORD...')
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(13): require_once('C:\\Users\\TABORD...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#4 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-settings.php on line 542
+[12-Aug-2026 19:03:40 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:40 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:40 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "u_enqueue" not found or invalid function name in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-canvas.php(17): wp_head()
+#8 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\TABORD...')
+#9 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(19): require_once('C:\\Users\\TABORD...')
+#10 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#11 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Aug-2026 19:03:40 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:40 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:41 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:41 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:48 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:48 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:48 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "u_enqueue" not found or invalid function name in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-canvas.php(17): wp_head()
+#8 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\TABORD...')
+#9 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(19): require_once('C:\\Users\\TABORD...')
+#10 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#11 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Aug-2026 19:03:48 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:48 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:49 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:49 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:49 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "u_enqueue" not found or invalid function name in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-canvas.php(17): wp_head()
+#8 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\TABORD...')
+#9 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(19): require_once('C:\\Users\\TABORD...')
+#10 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#11 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Aug-2026 19:03:49 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:03:49 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:06:41 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:06:41 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:06:41 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "u_enqueue" not found or invalid function name in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-canvas.php(17): wp_head()
+#8 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\TABORD...')
+#9 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(19): require_once('C:\\Users\\TABORD...')
+#10 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#11 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Aug-2026 19:06:41 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:06:41 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:06:45 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:06:45 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:06:45 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "u_enqueue" not found or invalid function name in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-canvas.php(17): wp_head()
+#8 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\TABORD...')
+#9 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(19): require_once('C:\\Users\\TABORD...')
+#10 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#11 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Aug-2026 19:06:45 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:06:45 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:41 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:41 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:41 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "u_enqueue" not found or invalid function name in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-canvas.php(17): wp_head()
+#8 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\TABORD...')
+#9 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(19): require_once('C:\\Users\\TABORD...')
+#10 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#11 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Aug-2026 19:12:41 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:41 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "u_enqueue" not found or invalid function name in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-canvas.php(17): wp_head()
+#8 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\TABORD...')
+#9 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(19): require_once('C:\\Users\\TABORD...')
+#10 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#11 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "u_enqueue" not found or invalid function name in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-canvas.php(17): wp_head()
+#8 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\TABORD...')
+#9 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(19): require_once('C:\\Users\\TABORD...')
+#10 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#11 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "u_enqueue" not found or invalid function name in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php:341
+Stack trace:
+#0 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#1 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#2 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#3 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#4 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#5 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#6 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#7 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-canvas.php(17): wp_head()
+#8 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\TABORD...')
+#9 C:\Users\TABORDA\Local Sites\udemy\app\public\wp-blog-header.php(19): require_once('C:\\Users\\TABORD...')
+#10 C:\Users\TABORDA\Local Sites\udemy\app\public\index.php(17): require('C:\\Users\\TABORD...')
+#11 {main}
+  thrown in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-includes\class-wp-hook.php on line 341
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php): Failed to open stream: No such file or directory in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
+[12-Aug-2026 19:12:42 UTC] PHP Warning:  include(): Failed opening 'C:\Users\TABORDA\Local Sites\udemy\app\public/wp-content/themes/udemy/includes/front/enqueue.php' for inclusion (include_path='.:/usr/share/php:/www/wp-content/pear') in C:\Users\TABORDA\Local Sites\udemy\app\public\wp-content\themes\udemy\functions.php on line 6
